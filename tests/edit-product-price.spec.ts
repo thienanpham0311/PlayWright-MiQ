@@ -1,6 +1,5 @@
 import { test, expect } from '../fixtures/base-fixture';
 import { Account } from '../config/Account';
-import { productData } from '../config/TestData';
 import { LoginFlow } from '../flows/LoginFlow';
 import { LoginPage } from '../pages/LoginPage';
 import { OverviewHomePage } from '../pages/OverviewHomePage';
@@ -11,7 +10,9 @@ test('Admin can edit and restore product prices', async ({ page }) => {
     const loginFlow = new LoginFlow(new LoginPage(page));
     const overviewHomePage = new OverviewHomePage(page);
     const productPage = new ProductPage(page);
-    const { name, cost, price } = productData.priceEdit;
+    const name = 'siu đen màn 14pro';
+    const cost = '15000';
+    const price = '20000';
 
     await loginFlow.loginAs(Account.ADMIN);
     await overviewHomePage.clickMenuDanhSachHangHoa();
