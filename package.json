@@ -1,0 +1,19 @@
+{
+  "name": "miq-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "@types/node": "^26.1.1",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "17.4.2"
+  }
+}
