@@ -4,7 +4,6 @@ import { Environment } from './Environment';
 
 export class ConfigReader {
     static get environment() {
-        // Use `?? Environment.DEV` if a default environment is needed.
         const env = process.env.ENV;
         if (env !== Environment.DEV && env !== Environment.UAT && env !== Environment.PROD) {
             throw new Error('ENV must be dev, uat, or prod.');
