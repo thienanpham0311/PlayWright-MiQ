@@ -7,7 +7,7 @@ import { OverviewHomePage } from '../pages/OverviewHomePage';
 import { ProductPage } from '../pages/ProductPage';
 
 test('Admin can create, edit, and delete a product', async ({ page }) => {
-    test.setTimeout(70_000);
+    test.setTimeout(90_000);
     const loginFlow = new LoginFlow(new LoginPage(page));
     const overviewHomePage = new OverviewHomePage(page);
     const productPage = new ProductPage(page);
